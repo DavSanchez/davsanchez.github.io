@@ -9,22 +9,16 @@ page:
     y las hieródulas de la Antigüedad, con mecánicas de seducción sagrada,
     belleza cautivadora y un voto de pertenencia al templo.
 tags:
-  - acks2
-  - rol
-  - clase
-  - variante
-  - diseño
-  - homebrew
-  - 🇪🇸
+- acks2
+- rol
+- clase
+- variante
+- diseño
+- homebrew
+- 🇪🇸
 ---
 
 <!-- LTeX: language=es -->
-
-> **Advertencia:** Este artículo describe una clase de personaje para un juego de
-> rol de mesa que explora temas de sexualidad, poder institucional y control
-> reproductivo como parte de su trasfondo narrativo. Las mecáncias y preceptos
-> aquí presentados son herramientas de juego para narrar historias en un
-> contexto de fantasía — no un reflejo de creencias o valores personales.
 
 ![Madre Aurëlyn, suma sacerdotisa de Ishtar](./img/Aurëlyn.png)
 
@@ -33,20 +27,21 @@ los primeros personajes que crearon mis jugadoras fue una
 [hojadanzante (Bladedancer)](http://autarch.com/) de Ishtar, una guerrera
 consagrada a la diosa mesopotámica del amor y la guerra. Pero pronto surgió la
 pregunta: ¿y si alguien quisiera interpretar una sacerdotisa *pura* de Ishtar —
-no una danzarina de espadas, sino una cortesana sagrada, una vasija del amor
-divino?
+no una danzarina de espadas, sino una cortesana sagrada, una anfitriona ritual y
+una cantora consagrada al esplendor y al deseo?
 
-La clase Priestest estándar de ACKS II está pensada para deidades pacíficas
-(Nephthys, Mityara), con preceptos de castidad, pacifismo y servicio
-hospitalario. No encajaba con Ishtar. Así que adapté la clase.
+La clase *Priestess* estándar de ACKS II está pensada para deidades de paz,
+curación y virtud cívica, con preceptos de castidad, pacifismo y servicio
+hospitalario. No encajaba con Ishtar. Al adaptar la clase, dejé el aspecto
+bélico en manos de la *Bladedancer* y centré la sacerdotisa en el amor, la
+hospitalidad sagrada y la seducción.
 
-El resultado es una clase variante que reemplaza los poderes de la Priestess
-estándar — Consolation, Diplomacy, Lay on Hands — por otros acordes al dominio
-dual de Ishtar: **Alluring Beauty**, **Seduction** y **Provoke the Passion**.
-Y sus preceptos, lejos de la castidad, exploran un modelo mucho más complejo:
-el de las **nadītu** mesopotámicas y las **hieródulas** del mundo antiguo,
-mujeres consagradas a una deidad cuya sexualidad era un activo del templo, no
-propio.
+El resultado es una clase variante que reemplaza los poderes de la *Priestess*
+estándar — *Consolation*, *Diplomacy*, *Lay on Hands* — por otros acordes al
+dominio de Ishtar: **Belleza Cautivadora**, **Seducción** y **Provocar la
+Pasión**, junto con preceptos que adaptan la lógica de las **nadītu**
+mesopotámicas, las **hieródulas** del mundo antiguo y la tradición de las
+cortesanas consagradas.
 
 ## La clase en mecánicas
 
@@ -58,135 +53,151 @@ propio.
 | **Armas** | Estiletes, dagas, dardos, cuchillos arrojadizos |
 | **Ataque y salvaciones** | Como mago (*mage*) |
 
-A simple vista, es una clase frágil. Sin armadura y con d4 de golpe, una
-sacerdotisa de Ishtar no está hecha para el combate directo. Su fuerza está en
-otro sitio.
+Sin armadura y con d4 de golpe, una sacerdotisa de Ishtar no está hecha para el
+combate cuerpo a cuerpo. Su fuerza reside en alterar reacciones sociales,
+controlar el ritmo de un encuentro y canalizar el favor de la diosa.
 
-### Alluring Beauty (Belleza Cautivadora)
+### Belleza Cautivadora (*Alluring Beauty*)
 
 Reemplaza a *Consolation*. La sacerdotisa proyecta un aura glamurosa que
-asombra y deslumbra. Obtiene **+1 a todas las tiradas de reacción** para
-impresionar e intimidar. Si el total llega a **12 o más**, los sujetos actúan
-como embelesados mientras estén en su presencia.
+asombra, deslumbra y seduce a quienes están en su presencia. Obtiene un
+bonificador de **+1 a las tiradas de reacción** para impresionar e intimidar a
+quienes encuentra. Si este bonificador da como resultado un total de **12 o
+más**, los sujetos actúan como si estuvieran *hechizados* (*bewitched*) mientras
+permanezcan en su presencia. Equivale a la competencia *Mystic Aura* elegida
+como poder de clase.
 
-Es, mecánicamente, la proficiencia *Mystic Aura* seleccionada como poder de
-clase.
+### Seducción (*Seduction*)
 
-### Seduction (Seducción)
+Reemplaza a *Diplomacy*. La sacerdotisa es naturalmente seductora o una
+seductora experimentada. Recibe un **+1 a las tiradas de reacción** al
+interactuar con criaturas potencialmente atraídas por ella. Este bonificador se
+apila con *Belleza Cautivadora*, pero no con *Diplomacia* ni *Intimidación*.
 
-Reemplaza a *Diplomacy*. La sacerdotisa está entrenada en el arte del cortejo,
-la coquetería y la seducción como herramienta diplomática y sagrada. Obtiene
-**+1 a todas las tiradas de reacción** cuando intenta seducir, cortejar o
-envolver emocionalmente a una criatura inteligente.
+### Provocar la Pasión (*Provoke the Passion*)
 
-### Provoke the Passion (Provocar la Pasión)
+Reemplaza a *Lay on Hands*. Mediante insinuaciones, provocaciones, cantos o
+coqueteo, la sacerdotisa usa su belleza cautivadora para despertar las pasiones
+de una criatura inteligente que pueda sentirse atraída por ella:
 
-Reemplaza a *Lay on Hands*. Es el poder más táctico de la clase y, para mí, el
-más interesante. La sacerdotisa puede usar su belleza para provocar las pasiones
-de una criatura inteligente:
-
-- **Acción:** asalto completo.
-- **Alcance:** 30' (9 m).
-- **Salvación:** El objetivo tira vs. Hechizos.
-- **Duración:** 1d4 + nivel asaltos.
-- **Efecto:** Depende de la reacción actual del objetivo:
+- **Acción:** asalto completo, permaneciendo inmóvil y sin realizar ninguna otra
+  acción.
+- **Alcance:** 30' (9 m); el objetivo debe poder verla y oírla.
+- **Salvación:** tirada de salvación contra **Conjuros** (el Árbitro puede
+  otorgar bonificadores o penalizadores según las circunstancias, el
+  temperamento de la criatura, su entrenamiento o su familiaridad con ella).
+- **Duración:** **1d4 asaltos + 1 asalto por nivel** de la sacerdotisa (si la
+  salvación tiene éxito, no queda provocada).
+- **Efecto:** depende de la reacción actual del objetivo:
 
 | Reacción Actual | Efecto |
 |-----------------|--------|
-| **Hostil** | Se enfurece y ataca al grupo sin cuidado |
-| **Descortés** | Se vuelve hostil, acosa verbal/físicamente |
-| **Neutral** | Se distrae, ignora sus deberes |
-| **Indiferente** | Se vuelve amigable, busca ayudar |
-| **Amigable** | Se encapricha, ayuda como si estuviera embelesado |
+| **Hostil** | Se enfurece y ataca a la sacerdotisa con preferencia sobre cualquier otro objetivo, sin importar su propia seguridad, mientras dure el efecto |
+| **Antipática (*Unfriendly*)** | Se vuelve hostil y busca acosar verbal o físicamente a la sacerdotisa durante la duración del efecto |
+| **Neutral** | Se distrae, ignorando sus tareas o deberes para prestar atención a la sacerdotisa durante la duración del efecto |
+| **Indiferente** | Se vuelve amigable y busca ayudar a la sacerdotisa durante la duración del efecto |
+| **Amistosa** | Queda prendada, ayudando a la sacerdotisa como si estuviera *hechizada* durante la duración del efecto |
 
-Si la sacerdotisa o un aliado ataca a la criatura mientras está provocada,
-esta se enfurece inmediatamente. Es un poder de control social, no de combate —
-y eso es precisamente lo que la hace única.
+Si la sacerdotisa o alguno de sus aliados ataca a la criatura mientras está
+provocada, esta entra inmediatamente en frenesí. Es un poder de control social
+y posicionamiento táctico, no de golpear en primera línea.
 
 ## Los preceptos: el corazón narrativo
 
-La clase estándar de Priestess exige castidad, pacifismo y votos de pobreza
-relativa. La sacerdotisa de Ishtar tiene un código mucho más matizado, y creo
-que es aquí donde la clase realmente brilla como herramienta narrativa.
+La *Priestess* estándar exige castidad y pacifismo. Una sacerdotisa aventurera
+de Ishtar no vive enclaustrada en un templo, pero lleva consigo las obligaciones
+y restricciones de su orden, con especial énfasis en el canto ritual, el
+esplendor y la hospitalidad sagrada.
 
-### 1. Vestiduras de la Leona
+### 1. Esplendor Carmesí
 
-La sacerdotisa debe vestir galas dignas de la gloria de Ishtar en público:
-ropajes regios pero sugerentes, joyas con la Estrella de ocho puntas o motivos
-de leona, cosméticos que realcen su belleza. Nunca puede aparecer en público
-con atuendos mustios o informes.
+La sacerdotisa debe vestir siempre las túnicas, velos o fajines escarlata de
+Ishtar —junto con kohl y aceites perfumados— cuando esté en público. Si las
+circunstancias hacen que extraños la vean desaliñada, sucia o despojada de sus
+adornos sagrados, pierde el uso de *Belleza Cautivadora*, *Seducción* y
+*Provocar la Pasión* hasta que se haya bañado, ungido y restaurado su
+apariencia; además, debe hacer una ofrenda de purificación de vino e incienso
+por valor de al menos **5 po** en el siguiente santuario, casa de baños o hogar
+de taberna que visite (de lo contrario, se considera que ha quebrantado sus
+preceptos).
 
-### 2. Rito del Lucero Vespertino
+### 2. Himno al Lucero Vespertino
 
-Debe ofrecer plegarias a Ishtar al atardecer durante una hora, quemando
-incienso, ungiéndose con aceites y recitando las gestas de la diosa.
+Al anochecer (con la salida de Venus/Ishtar), la sacerdotisa debe dedicar **1
+hora (6 turnos)** a quemar incienso, verter libaciones de vino y entonar himnos
+sagrados (*Interpretar: cantar*).
 
-### 3. El Servicio Semanal (**el polémico**)
+### 3. El Rito de la Séptima Noche
 
-> La sacerdotisa debe realizar un **acto de cortesana sagrada** en un templo de
-> Ishtar al menos **una vez por semana**. Este es un rito de devoción que genera
-> ingresos para el templo — el pago del cliente es una ofrenda a Ishtar, no
-> beneficio personal.
+Cada séptima noche, la sacerdotisa debe presidir la hospitalidad sagrada:
+cantando, sirviendo vino, ungiendo a un suplicante y compartiendo su lecho como
+bendición viviente de la gracia de Ishtar. Si no hay templo o no es posible
+realizar el rito en una posada o sala privada (por ejemplo, en tierras salvajes
+o en una mazmorra), el deber se pospone o se sustituye por una vigilia
+nocturna completa de canto y oración bajo las estrellas. Al regresar a la
+civilización, debe compensar las semanas acumuladas con servicio extra o una
+donación de **200 mo por semana** perdida, y nunca puede rechazar a un
+suplicante sincero que ofrezca un diezmo adecuado al templo en la séptima noche,
+salvo que sea enemigo de la fe.
 
-Si no hay templo disponible (durante viajes o mazmorras), el deber se pospone.
-Al regresar a la civilización, debe compensar las semanas acumuladas con
-servicio extra o una donación de 200 mo por semana perdida.
+Usar *Belleza Cautivadora*, *Seducción* o *Provocar la Pasión* durante la
+aventura no sustituye este rito; son herramientas de presencia y control
+táctico, no el oficio ritual de la séptima noche.
 
-**Importante:** Usar *Alluring Beauty* o *Provoke the Passion* durante la
-aventura NO es actividad sexual ni cuenta como este deber. Son aplicaciones
-tácticas del dominio guerrero de Ishtar — equivalentes a un guerrero blandiendo
-su espada.
+### 4. Santidad de la Belleza y la Pasión
 
-### 4. Derecho de Conquista
+La sacerdotisa no es pacifista, pero nunca debe dar muerte a un humano o
+semihumano indefenso, rendido o que se encuentre bajo los efectos de *Belleza
+Cautivadora* o *Provocar la Pasión*, salvo que se trate de una abominación.
+Tampoco puede emplear su magia o su encanto para quebrantar la ley sagrada de la
+hospitalidad o los juramentos pronunciados en el lecho.
 
-La sacerdotisa no es pacifista. Puede matar en combate, en defensa propia o en
-guerra santa. Pero no puede ejecutar a un enemigo rendido o desarmado, a menos
-que sea una abominación. Por cada vida que tome en nombre de Ishtar, debe
-ofrecer una breve plegaria de agradecimiento.
+### 5. Desposada con la Diosa
 
-### 5. Voto de Pertenencia (**el restrictivo**)
+Hasta alcanzar el rango de Suma Sacerdotisa (7.º nivel), la sacerdotisa
+pertenece a Ishtar. Solo puede tener actividad sexual cuando esta genere
+beneficio directo para el culto o un templo de Ishtar, y tiene prohibido:
 
-> La sacerdotisa pertenece a Ishtar. Su cuerpo y su sexualidad son propiedades
-> del templo, no suyas. Solo puede tener actividad sexual cuando esta genere
-> beneficio directo para un templo de Ishtar.
-
-Tiene prohibido:
 - **Casarse.** Está desposada con Ishtar.
-- **Mantener una relación romántica exclusiva.** El afecto genuino hacia una
-  sola persona constituye una división de la lealtad debida a la diosa.
-- **Tener hijos.** Si concibe, la criatura pertenece al templo, que decidirá
-  su crianza y destino.
+- **Mantener una relación romántica exclusiva.** El vínculo exclusivo divide la
+  devoción debida a la diosa.
+- **Tener hijos.** Debe recurrir a infusiones herbales o purificación divina para
+  permanecer estéril hasta alcanzar el rango de Suma Sacerdotisa (7.º nivel);
+  si concibe, el destino de la criatura queda en manos del templo.
 
-### 6. Voluntad de la Diosa
+### 6. Abundancia y Voluntad de la Diosa
 
-No puede usar su magia ni sus encantos para promover el caos o a los enemigos
-de Ishtar. Cualquier beneficio material directo obtenido mediante seducción debe
-ser donado al templo o empleado para promover la fe.
+Como recipiente viviente del esplendor de Ishtar, debe adornarse con sedas
+finas, perfumes, cosméticos y joyas de oro o lapislázuli, y ofrecer libaciones
+y hospitalidad a viajeros y patrones dignos. Debe gastar al menos **el doble de
+los gastos de manutención mensuales normales para su nivel** en vestimenta,
+acicalamiento, perfumes y hospitalidad, financiando este tren de vida mediante
+los diezmos del templo y los obsequios de sus admiradores. No puede usar su
+magia ni sus encantos para promover el caos o a los enemigos de Ishtar, y todo
+beneficio material directo obtenido por seducción debe destinarse al templo o a
+promover la fe.
 
 ## Inspiración histórica
 
-Cuando diseñé estos preceptos, quise que tuvieran raíces reales. No quería
-inventar un código arbitrario — quería que reflejara cómo funcionaban
-realmente los templos de diosas del amor en la Antigüedad.
+El diseño de estos preceptos toma referencias históricas y literarias de la
+Antigüedad para dar cuerpo a la institución religiosa dentro del juego.
 
 | Modelo | Cultura | Paralelo |
 |--------|---------|----------|
-| **Nadītu** | Mesopotamia (Código de Hammurabi, ca. 1750 a.C.) | Mujeres consagradas a un dios. Prohibición expresa de tener hijos y poseer propiedades. El templo controlaba su capacidad económica y reproductiva. |
-| **Devadasī** | India medieval (siglos VI-XVII) | "Siervas de la deidad". Casadas con el dios, no podían casarse con mortales. Su actividad sexual generaba ingresos para el templo. |
-| **Hieródulas de Comana** | Anatolia (Reino del Ponto, s. I a.C.) | Consideradas esclavas sagradas del templo de Ma. Estrabón reporta miles en una sola ciudad-templo. |
-| **Templo de Afrodita en Corinto** | Grecia clásica (s. V a.C.) | Estrabón documenta más de mil *hierodoulai* que generaban riqueza considerable para el templo. |
+| **Nadītu** | Mesopotamia (Código de Hammurabi, ca. 1750 a.C.) | Mujeres consagradas a una deidad. Prohibición de tener hijos y reglas estrictas sobre patrimonio y autonomía bajo supervisión institucional. |
+| **Devadasī** | India medieval (siglos VI-XVII) | "Siervas de la deidad", vinculadas ritualmente al templo y a las artes escénicas o musicales, con ingresos ligados al culto. |
+| **Hieródulas de Comana** | Anatolia (Reino del Ponto, s. I a.C.) | Personal de culto vinculado a un gran santuario urbano con fuerte peso económico y ritual, descrito por Estrabón. |
+| **Templo de Afrodita en Corinto** | Grecia clásica (s. V a.C.) | Gran número de *hierodoulai* y cortesanas asociadas a la vida portuaria y al prestigio del santuario según las fuentes clásicas. |
 
-Este no es un tema cómodo. La prostitución sagrada era, en la práctica, control
-institucional sobre el cuerpo y la fertilidad de las mujeres. Pero también era,
-en muchas de estas culturas, una de las pocas vías hacia el estatus, la
-independencia económica y el poder político femenino. La clase refleja esa
-tensión.
+En las fuentes antiguas, estas figuras combinaban prestigio ritual, capacidad
+económica y sujeción a normas estrictas del templo. Llevar esa tensión a la
+mesa permite que la clase tenga peso real más allá de una lista de bonificadores.
 
 ## La crisis de fe como drama jugable
 
-El Voto de Pertenencia no es un "no absoluto" — es un "sí, pero con
-consecuencias". Si la jugadora decide explorar un romance o una relación, el
-conflicto es real y medible:
+Quebrantar el voto de pertenencia —por ejemplo, buscando un romance estable o
+una relación exclusiva antes del 7.º nivel— tiene consecuencias directas en el
+juego:
 
 1. La sacerdotisa pierde sus poderes divinos.
 2. Para recuperarlos, debe completar una *Quest* (Geas) impuesta por la suma
@@ -194,51 +205,49 @@ conflicto es real y medible:
 3. El conjuro *Atonement* (nivel 5) puede restaurarla si hay verdadero
    arrepentimiento.
 
-Esto no es punitivo. Es una **decisión narrativa con peso mecánico**. La
-jugadora elige qué es más importante para su personaje: el amor o la fe.
+Es un conflicto de campaña con consecuencias mecánicas claras, no un castigo
+arbitrario.
 
 ## La ilustración: Madre Aurëlyn
 
 ![Aurëlyn, Madre Superiora del Velo](./img/Aurëlyn_2.png)
 
-Las imágenes que acompañan este artículo son de **Madre Aurëlyn**, la suma
-sacerdotisa de Ishtar en mi campaña. Aurëlyn es una mujer menuda de 32 años, de
+Las imágenes que acompañan este artículo representan a **Madre Aurëlyn**, la suma
+sacerdotisa de Ishtar en la campaña. Aurëlyn es una mujer menuda de 32 años, de
 cabello largo y castaño, cintura estrecha y una sonrisa que los patricios de
 Cimbar describían como "peligrosa". Se formó como cortesana sagrada en la
-capital de Chessenta, donde su resplandor beatífico y sus encantos naturales la
-convirtieron en una favorita entre la élite.
+capital de Chessenta, donde su presencia y su dominio de las artes de corte le
+dieron influencia entre la élite.
 
-Su estética — ropajes de lino y seda en púrpura tyria y oro, joyas de
-lapislázuli y cornalina, la diadema con la estrella de ocho puntas — es la
-imagen misma de la clase que hemos descrito. Es, en muchos sentidos, el
-ejemplo perfecto de lo que esta clase variante puede aportar a una mesa de
-juego.
+Sus ropajes de lino y seda en púrpura y oro, las joyas de lapislázuli y
+cornalina y la diadema con la estrella de ocho puntas resumen visualmente el
+tono de la clase en partida.
 
 ## Notas de diseño
 
-Separé el antiguo "deber sexual" unitario en dos preceptos diferenciados:
+Separé las obligaciones de la clase para que cada una cumpla una función clara
+en la campaña:
 
-| Precepto | ¿Qué exige? | ¿Qué restringe? |
-|----------|-------------|-----------------|
-| **3. Servicio Semanal** | Frecuencia mínima (≥1/semana) | Nada — es un deber positivo |
-| **5. Voto de Pertenencia** | Solo para beneficio del templo | Relaciones estables, matrimonio, hijos |
+| Precepto | Qué exige | Qué restringe |
+|----------|-----------|---------------|
+| **3. Rito de la Séptima Noche** | Frecuencia semanal (o vigilia / compensación) | Obligación ritual y de hospitalidad |
+| **5. Voto de Pertenencia** | Solo en beneficio del culto hasta el 7.º nivel | Matrimonio, relaciones exclusivas, hijos |
+| **6. Abundancia Sagrada** | Gasto mensual ≥ 2x manutención por nivel | Avaricia o uso del encanto contra la fe |
 
-Esta separación permite que la clase sea jugable sin ser incómoda: la jugadora
-puede usar todos sus poderes tácticos sin restricción, y el deber semanal es un
-marcador de trasfondo, no una mecánica de partida. La restricción real — el
-Voto de Pertenencia — solo entra en juego si la jugadora decide explorar ese
-terreno narrativo.
+De este modo, la jugadora puede emplear sus poderes tácticos sin trabas
+innecesarias, mientras que el gasto mensual, el canto del atardecer y la
+séptima noche anclan al personaje en el mundo y sus facciones. Una variante
+particular puede priorizar *Interpretar (cantar)* frente a la danza ritual
+habitual, adaptando el papel de la sacerdotisa como cantora sagrada sin alterar
+la estructura básica de la clase.
 
-La clase está inspirada en parte por el *Ecclesiastic of Aliya* de Arbrethil
-(*Customizing the Clergy*, 2024), que ya exploraba una diosa del amor sin
-pacifismo ni castidad. Mi contribución fue añadir el control institucional y la
-tensión fe vs. amor como drama jugable.
+El enfoque toma como referencia parcial el *Ecclesiastic of Aliya* de
+Arbrethil (*Customizing the Clergy*, 2024), que ya planteaba una diosa del
+amor sin pacifismo ni castidad, añadiendo aquí las mecánicas de *ACKS II* y el
+conflicto entre devoción institucional y vínculos personales.
 
 ## Disponibilidad
 
-La clase está publicada como material de campaña para mi partida de ACKS II en
-los Antiguos Imperios. Si alguien quiere usarla en su propia mesa, solo pido
-dos cosas: contexto histórico (no es una clase para cualquier campaña) y
-comunicación con tus jugadores sobre los temas que aborda.
-
-*Built with Emanote*
+Material de campaña para *ACKS II* ambientado en los Antiguos Imperios. Si lo
+usas en tu mesa, conviene encajarlo en el tono de la campaña y comentarlo con
+el grupo antes de empezar.
