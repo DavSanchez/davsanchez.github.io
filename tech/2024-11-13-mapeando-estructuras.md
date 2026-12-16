@@ -7,6 +7,8 @@ tags:
   - fp
   - tech
   - 🇪🇸
+page:
+  lang: es
 ---
 <!-- LTeX: language=es -->
 

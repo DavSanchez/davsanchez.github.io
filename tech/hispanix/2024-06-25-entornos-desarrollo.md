@@ -5,6 +5,8 @@ tags:
   - nix
   - tech
   - 🇪🇸
+page:
+  lang: es
 ---
 <!-- LTeX: language=es -->
 

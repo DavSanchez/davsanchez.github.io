@@ -28,3 +28,60 @@ template:
 
   # If you are hosting on GitLab Pages, you may want to remove this.
   urlStrategy: pretty
+
+  # Spanish UI strings (Emanote only ships en/fr/zh built-in; missing keys fall back to en).
+  i18n:
+    es:
+      siteTitle: David SLT
+      home: Inicio
+      goToHome: Ir al inicio
+      index: Índice
+      viewIndex: Ver índice
+      tags: Etiquetas
+      viewTags: Ver etiquetas
+      tasks: Tareas
+      viewTasks: Ver tareas
+      search: Buscar (Ctrl+K)
+      searchPlaceholder: Buscar (Ctrl+K) ...
+      toggleDarkMode: Cambiar modo oscuro
+      toggleSidebar: Mostrar/ocultar barra lateral
+      maximizeNoteArea: Maximizar área de nota
+      restoreNoteArea: Restaurar diseño de la nota
+      siteIcon: Icono del sitio
+      tag: Etiqueta
+      viewFolgezettelChildren: Ver notas hijas
+      childrenInsideTitle: "{count} notas dentro"
+      onThisPage: En esta página
+      timeline: Cronología
+      linkedFrom: Enlazado desde
+      subtags: Subetiquetas
+      notes: Notas
+      footnotes: Notas al pie
+      footnote: Nota al pie
+      footnoteLabel: "Nota al pie {idx}"
+      copyLink: Copiar enlace
+      copyLinkToHeading: Copiar enlace a la sección
+      embeddedNote: Nota incrustada
+      openPdf: Abrir PDF
+      videoUnsupported: "Tu navegador no admite vídeo HTML5. En su lugar, aquí tienes un {link}."
+      videoLinkText: enlace al vídeo
+      audioUnsupported: "Tu navegador no admite audio HTML5. En su lugar, aquí tienes un {link}."
+      audioLinkText: enlace al audio
+      copyCode: Copiar código
+      copyCodeToClipboard: Copiar código al portapapeles
+      copied: ¡Copiado!
+      copyFailed: Error al copiar
+      missingLink: "! Enlace ausente"
+      ambiguousLink: "! Enlace ambiguo"
+      brokenLinkTooltip: El enlace está roto
+      ambiguousLinkTooltip: El enlace es ambiguo
+      emanoteError: Error de Emanote
+      badYamlFiles: "Emanote: archivos YAML incorrectos"
+      notebookIssue: Tu cuaderno tiene un problema.
+      fixIt: "Arríglalo (esta página se recargará), o {link}."
+      goToRoot: ir a /
+      taskIndex: Índice de tareas
+      tagIndex: Índice de etiquetas
+      tagIndexTitle: "{tag} - Índice de etiquetas"
+      generatedByVersion: "Generado por Emanote {version}"
+      embeds: incrustaciones

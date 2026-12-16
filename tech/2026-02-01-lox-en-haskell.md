@@ -3,6 +3,7 @@ title: "Implementando Lox en Haskell"
 short-title: "Lox en Haskell"
 date: 2026-02-01
 page:
+  lang: es
   bodyHtml: |
     <snippet var="js.mermaid" />
   description: |
