@@ -6,7 +6,7 @@ feed:
   enable: true
   title: Tech
 page:
-  siteUrl: davidslt.es/tech
+  siteUrl: https://davidslt.es
 ---
 
 Some articles, both in Spanish and English.
@@ -14,5 +14,5 @@ Some articles, both in Spanish and English.
 ## Items
 
 ```query
-path:tech/*
+path:tech/**
 ```
